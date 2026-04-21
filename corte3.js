@@ -45,43 +45,55 @@ class ListaEnlazada {
     
     }
     eliminar(dato) {
-        if (!this.cabeza) return;
-        if (this.cabeza.dato == dato) {
-            this.cabeza = this.cabeza.siguiente;
-            return;
-        }
-        let actual = this.cabeza;
-        while (actual,siguiente && actual.siguiente.dato !== dato) {
-            actual = actual.siguiente;
-        }
-        if (actual.siguiente) {
-            actual.siguiente = actual,siguiente.siguiente;
-        }
-
+      if (!this.cabeza) return;
+  
+      if (this.cabeza.dato === dato) {
+        this.cabeza = this.cabeza.siguiente;
+        return;
+      }
+  
+      let actual = this.cabeza;
+  
+      while (actual.siguiente && actual.siguiente.dato !== dato) {
+        actual = actual.siguiente;
+      }
+  
+      if (actual.siguiente) {
+        actual.siguiente = actual.siguiente.siguiente;
+      }
     }
 }
 
-const paises = new ListaEnlazada();
+const pintores = new ListaEnlazada();
 
-paises.agregar("Colombia");
-paises.agregar("Mexico");
-paises.agregar("Peru");
+pintores.agregar("Leonardo da Vinci");
+pintores.agregar("Vincent van Gogh");
+pintores.agregar("Pablo Picasso");
+pintores.agregar("Frida Kahlo");
+pintores.agregar("Miguel Angel");
+pintores.agregar("Fernando Botero");
+pintores.agregar("Francisco Antonio Cano");
 
-paises.mostrar();
+
+console.log("Lista de Pintores: ")
+pintores.mostrar();
 
 
 
 //modificar
-paises.modificar("Mexico","USA");
+pintores.modificar("Frida Kahlo","Rembrandt");
+pintores.modificar("Francisco Antonio Cano","Caravaggio");
+pintores.modificar("Fernando Botero","El bosco");
 
-//mostrar
-console.log("lista original:");
-paises.mostrar();
+
+console.log("lista modificada: ");
+pintores.mostrar();
 
 
 //eliminar
-paises.eliminar ("Colombia","Peru");
+pintores.eliminar ("Pablo Picasso");
 
-//mostrar
-console.log("lista modificada:");
-paises.mostrar();
+
+console.log("lista modificada 2:");
+pintores.mostrar();
+
