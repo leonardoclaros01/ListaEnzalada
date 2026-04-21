@@ -68,3 +68,12 @@ paises.agregar("Mexico");
 paises.agregar("Peru");
 
 paises.mostrar();
+
+
+
+//modificar
+paises.modificar("Mexico","USA");
+
+//mostrar
+console.log("lista original:");
+paises.mostrar();
