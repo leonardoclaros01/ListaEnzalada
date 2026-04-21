@@ -12,7 +12,7 @@ class ListaEnlazada {
     }
 
     agregar(dato){
-        const nuevoNodo = new nodo(dato);
+        const nuevoNodo = new Nodo(dato);
 
         if (!this.cabeza){
             this.cabeza = nuevoNodo;
@@ -60,3 +60,11 @@ class ListaEnlazada {
 
     }
 }
+
+const paises = new ListaEnlazada();
+
+paises.agregar("Colombia");
+paises.agregar("Mexico");
+paises.agregar("Peru");
+
+paises.mostrar();
