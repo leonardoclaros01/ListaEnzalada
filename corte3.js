@@ -77,3 +77,11 @@ paises.modificar("Mexico","USA");
 //mostrar
 console.log("lista original:");
 paises.mostrar();
+
+
+//eliminar
+paises.eliminar ("Colombia","Peru");
+
+//mostrar
+console.log("lista modificada:");
+paises.mostrar();
